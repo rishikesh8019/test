@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Doctor Appointment</title>
+    <title>Doctor Appointment1234</title>
 </head>
 <body>
     <h2>Book a Doctor Appointment</h2>
