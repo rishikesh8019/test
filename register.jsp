@@ -47,8 +47,7 @@
         String doctorName = request.getParameter("doctorName");
         String appointmentDate = request.getParameter("appointmentDate");
         String appointmentTime = request.getParameter("appointmentTime");
-
-        if (patientName != null && appointmentDate != null) {
+        if (patientName != null && appointmentDate != null && appointmentTime != null) {
     %>
         <h3>Appointment Booked Successfully!</h3>
         <p><b>Patient Name:</b> <%= patientName %></p>
